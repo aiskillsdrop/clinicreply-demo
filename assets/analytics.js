@@ -15,7 +15,7 @@
   'use strict';
 
   // Leave as PLACEHOLDER until the GoatCounter account exists.
-  var GOATCOUNTER_CODE = 'PLACEHOLDER';
+  var GOATCOUNTER_CODE = 'clinicreply';
 
   var KNOWN = {
   "bealby-jones":true,
