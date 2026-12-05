@@ -231,7 +231,7 @@
         if (has(/sunday/, s)) extra = ' We’re closed on Sundays, but I can take your details now and the team will get back to you on Monday.';
         else if (has(/saturday/, s)) extra = ' Saturday appointments are by appointment only, and they go quickly.';
         else if (has(/evening|late|after work/, s)) extra = ' Thursday is our late evening, until 8pm.';
-        return msg('Our opening hours are: ' + HOURS_TEXT + ' ' + st.text + extra, ['Book an appointment', 'Emergency help']);
+        return msg('Our opening hours are: ' + HOURS_TEXT + (has(/sunday|saturday|evening|late|after work|weekend/, s) ? '' : ' ' + st.text) + extra, ['Book an appointment', 'Emergency help']);
       }
       if (has(/emergenc|urgent|toothache|tooth ache|pain|hurt|broken|snapped|cracked|abscess|bleed|swell|knocked|lost (a )?(filling|crown)|fell out|wisdom/, s)) {
         return msg(emergencyText(st), st.open ? ['Request an urgent appointment', 'Opening hours'] : ['Request a call back', 'Opening hours']);
