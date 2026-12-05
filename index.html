@@ -6,8 +6,10 @@
 <title>Brightsmile Dental, Manchester — DEMO of the ClinicReply website assistant</title>
 <meta name="description" content="A demonstration of ClinicReply: a website assistant that answers patient questions and requests appointments 24/7. Brightsmile Dental is a fictional clinic.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0b2a3c">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7c86'/%3E%3Cpath d='M18 22h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H32l-8 7v-7h-6a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4z' fill='%23fff'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1d3e9e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3e9e'/%3E%3Cpath d='M18 22h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H32l-8 7v-7h-6a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -16,7 +18,7 @@
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Brightsmile Dental (demo)">
-      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e7c86"/><path d="M9 11c0-2 1.6-3 3.5-3 1.4 0 2.4.6 3.5.6s2.100-.6 3.500-.6c1.900 0 3.500 1 3.500 3 0 3-1.200 4.500-1.500 8-.2 2-.8 5-2.200 5-1.200 0-1.200-3-2.100-3.800-.4-.4-.8-.4-1.200 0-.9.800-.9 3.800-2.100 3.800-1.400 0-2-3-2.200-5-.3-3.500-1.500-5-1.500-8z" fill="#fff"/></svg>
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#1d3e9e"/><path d="M9 11c0-2 1.6-3 3.5-3 1.4 0 2.4.6 3.5.6s2.100-.6 3.500-.6c1.900 0 3.500 1 3.500 3 0 3-1.200 4.500-1.500 8-.2 2-.8 5-2.200 5-1.200 0-1.200-3-2.100-3.800-.4-.4-.8-.4-1.200 0-.9.800-.9 3.800-2.100 3.800-1.400 0-2-3-2.200-5-.3-3.500-1.500-5-1.500-8z" fill="#fff"/></svg>
       Brightsmile Dental
     </a>
     <nav class="main" aria-label="Main">
@@ -33,8 +35,8 @@
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <div>
-      <h1>Friendly, modern private dentistry in Manchester.</h1>
+    <div class="copy">
+      <h1><span class="ln">Friendly, modern</span> <span class="ln">private dentistry</span> <span class="ln">in Manchester.</span></h1>
       <p class="lead">Check-ups, hygiene, whitening, bonding, clear aligners and implants, with straightforward prices and a team that never rushes you.</p>
       <div class="cta">
         <a class="btn" href="#" data-open-chat>Chat to our assistant</a>
@@ -42,6 +44,7 @@
       </div>
     </div>
     <aside class="hours-card" aria-labelledby="hrs">
+      <i class="rv a" aria-hidden="true"></i><i class="rv b" aria-hidden="true"></i><i class="rv c" aria-hidden="true"></i><i class="rv d" aria-hidden="true"></i>
       <h2 id="hrs">Opening hours</h2>
       <table>
         <tr><td>Monday – Wednesday</td><td>8:30am – 6pm</td></tr>
@@ -75,16 +78,16 @@
     <h2 class="sec">Fees</h2>
     <p class="sub">Starting prices. The dentist always gives you a written quote before treatment.</p>
     <div class="fees">
-      <div class="price"><span>New patient check-up (x-rays if needed)</span><span>from £65</span></div>
-      <div class="price"><span>Hygienist appointment</span><span>from £75</span></div>
-      <div class="price"><span>Filling</span><span>from £95</span></div>
-      <div class="price"><span>Tooth whitening</span><span>from £350</span></div>
-      <div class="price"><span>Composite bonding</span><span>from £250 per tooth</span></div>
-      <div class="price"><span>Crown</span><span>from £650</span></div>
-      <div class="price"><span>Root canal treatment</span><span>from £450</span></div>
-      <div class="price"><span>Clear aligners</span><span>from £2,500</span></div>
-      <div class="price"><span>Dental implant</span><span>from £2,200</span></div>
-      <div class="price"><span>Emergency appointment</span><span>from £85</span></div>
+      <div class="price"><span>New patient check-up (x-rays if needed)</span><i aria-hidden="true"></i><span>from £65</span></div>
+      <div class="price"><span>Hygienist appointment</span><i aria-hidden="true"></i><span>from £75</span></div>
+      <div class="price"><span>Filling</span><i aria-hidden="true"></i><span>from £95</span></div>
+      <div class="price"><span>Tooth whitening</span><i aria-hidden="true"></i><span>from £350</span></div>
+      <div class="price"><span>Composite bonding</span><i aria-hidden="true"></i><span>from £250 per tooth</span></div>
+      <div class="price"><span>Crown</span><i aria-hidden="true"></i><span>from £650</span></div>
+      <div class="price"><span>Root canal treatment</span><i aria-hidden="true"></i><span>from £450</span></div>
+      <div class="price"><span>Clear aligners</span><i aria-hidden="true"></i><span>from £2,500</span></div>
+      <div class="price"><span>Dental implant</span><i aria-hidden="true"></i><span>from £2,200</span></div>
+      <div class="price"><span>Emergency appointment</span><i aria-hidden="true"></i><span>from £85</span></div>
     </div>
     <p class="note">Demo figures for a fictional practice. Brightsmile Dental is a private practice and does not provide NHS treatment.</p>
   </div>
@@ -99,12 +102,12 @@
       <li><b>Qualifies the enquiry</b>Treatment, new or existing patient, preferred time, name, phone and email, with a clear consent step.</li>
       <li><b>Hands it to your team</b>You get one email per enquiry, marked if it came in out of hours. Your team confirms the slot.</li>
     </ol>
-    <div class="grid" style="margin-top:18px">
+    <div class="facts">
       <div class="card"><h3>Careful by design</h3><p>It doesn’t give clinical advice. Emergencies and red-flag symptoms point to 999, NHS 111 or your emergency line, and it says clearly that it’s an automated assistant.</p></div>
       <div class="card"><h3>Privacy-minded</h3><p>It asks patients not to share medical details, records consent to be contacted, and doesn’t use advertising trackers.</p></div>
       <div class="card"><h3>Works with your site</h3><p>One small snippet on your existing website. No new booking system and no change to your diary software.</p></div>
     </div>
-    <p style="margin:26px 0 8px;color:#fff;font-weight:600">Try it. Open the chat and ask, or tap an example:</p>
+    <p class="try-lead">Try it. Open the chat and ask, or tap an example:</p>
     <div class="tries">
       <a href="#" data-try="How much is a check-up?">How much is a check-up?</a>
       <a href="#" data-try="Are you open on Sunday?">Are you open on Sunday?</a>
@@ -112,18 +115,20 @@
       <a href="#" data-try="I have toothache">I have toothache</a>
       <a href="#" data-try="I'd like to book a check-up">I’d like to book a check-up</a>
     </div>
-    <p style="margin:22px 0 0;color:#b9d0d6;font-size:15px">Got this link in an email from us? Reply if you’d like one of the five free two-month pilots. No card, and no obligation to leave a review.</p>
+    <p class="try-foot">Got this link in an email from us? Reply if you’d like one of the five free two-month pilots. No card, and no obligation to leave a review.</p>
   </div>
 </section>
 
 <section class="alt" id="pilot">
   <div class="wrap">
+    <div class="plate">
     <h2 class="sec">Free pilot for 5 UK clinics</h2>
     <p class="sub">We’re offering the first five independent UK dental practices a free two-month pilot. We set the assistant up with your hours, treatments and prices. You pay nothing — no card, no contract, no obligation.</p>
     <div class="grid">
       <div class="card"><h3>What you get</h3><p>A version written from your own website, a small snippet for your existing site, and each enquiry emailed to your reception, marked if it arrived out of hours. Setup and two months are free.</p></div>
       <div class="card"><h3>What we ask</h3><p>Honest feedback at the end of the two months. If you’re happy, you’re welcome to leave a public review or a short testimonial. That is entirely optional. The free pilot does not depend on a review, positive or otherwise.</p></div>
       <div class="card"><h3>How to take part</h3><p>If you received an email from us, just reply. Places are limited to five. A public contact address will be added here once it is confirmed — we won’t put a form on this page that goes nowhere.</p></div>
+    </div>
     </div>
   </div>
 </section>
@@ -154,10 +159,10 @@
 
 <div id="cr-panel" role="dialog" aria-label="Brightsmile Dental virtual receptionist (demo)" hidden>
   <div class="cr-head">
-    <div class="t"><b>Brightsmile Assistant</b><small>Automated · replies instantly</small></div>
+    <div class="t"><b>Brightsmile Assistant</b><small>Automated, replies instantly</small></div>
     <span class="cr-badge">DEMO</span>
-    <button class="cr-ibtn" id="cr-reset" type="button" aria-label="Restart conversation" title="Restart">↻</button>
-    <button class="cr-ibtn" id="cr-close" type="button" aria-label="Close chat">✕</button>
+    <button class="cr-ibtn" id="cr-reset" type="button" aria-label="Restart conversation" title="Restart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></svg></button>
+    <button class="cr-ibtn" id="cr-close" type="button" aria-label="Close chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
   <div class="cr-note">Demo only: nothing you type here is sent or stored. Please don’t enter real personal details.</div>
   <div id="cr-log" role="log" aria-live="polite" aria-relevant="additions"></div>
@@ -167,7 +172,7 @@
     <input id="cr-input" type="text" maxlength="500" placeholder="Type your message…" enterkeyhint="send">
     <button id="cr-send" type="submit">Send</button>
   </form>
-  <div class="cr-foot">Automated assistant. No medical advice. In an emergency call 999. <a href="privacy.html">Privacy</a></div>
+  <div class="cr-foot">Automated assistant. No medical advice. In an emergency call <b class="e999">999</b>. <a href="privacy.html">Privacy</a></div>
 </div>
 
 <script src="assets/engine.js"></script>
